@@ -187,7 +187,7 @@
   margin: 0;
   font-size: clamp(105px, 14vw, 260px);
   font-weight: 500;
-  line-height: 0.73;
+  line-height: 0.9;
   text-transform: uppercase;
   letter-spacing: -0.075em;
 }
@@ -878,7 +878,7 @@
   margin: 0;
   font-size: clamp(70px, 10vw, 170px);
   font-weight: 400;
-  line-height: 0.88;
+  line-height: 0.9;
   letter-spacing: -0.065em;
   text-transform: uppercase;
 }
@@ -1274,7 +1274,7 @@
   margin: 0;
   font-size: clamp(120px, 21vw, 360px);
   font-weight: 400;
-  line-height: 0.72;
+  line-height: 0.9;
   text-transform: uppercase;
   letter-spacing: -0.075em;
 }
@@ -1464,8 +1464,9 @@
   background: var(--work-blue);
   color: var(--work-dark);
   text-decoration: none;
-  font-size: 30px;
+  font-size: 24px;
   transition: transform 0.35s ease;
+  text-align: center;
 }
 .work-contact__button:hover {
   transform: scale(1.06);
@@ -1626,6 +1627,11 @@
   }
   .work-footer__top {
     justify-self: start;
+  }
+}
+@media (max-width: 359px) {
+  .work-contact__text {
+    font-size: 50px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -1850,7 +1856,7 @@
   margin: 0;
   font-size: clamp(78px, 11vw, 180px);
   font-weight: 400;
-  line-height: 0.86;
+  line-height: 0.9;
   text-transform: uppercase;
   letter-spacing: -0.065em;
 }
@@ -2229,8 +2235,9 @@
   background: var(--about-blue);
   color: var(--about-dark);
   text-decoration: none;
-  font-size: 24px;
+  font-size: 18px;
   transition: transform 0.35s ease;
+  text-align: center;
 }
 .about-contact__button:hover {
   transform: scale(1.06);
@@ -2403,6 +2410,11 @@
   }
   .about-footer__top {
     justify-self: start;
+  }
+}
+@media (max-width: 359px) {
+  .about-contact__text {
+    font-size: 50px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -2625,7 +2637,7 @@
   margin: 0;
   font-size: clamp(84px, 12vw, 190px);
   font-weight: 400;
-  line-height: 0.84;
+  line-height: 0.9;
   text-transform: uppercase;
   letter-spacing: -0.065em;
 }
